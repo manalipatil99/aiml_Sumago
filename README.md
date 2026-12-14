@@ -1,6 +1,6 @@
 # 🚀 AIML Internship: Python Power-Up Log
 
-Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the first five days of my training.
+Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the first six days of my training.
 
 > **Mission:** Learn the Python fundamentals that help power bigger AIML projects.
 
@@ -13,7 +13,7 @@ Jump to a training day:
 - [Day 3: Strings](#day-3-strings)
 - [Day 4: Lists and Tuples](#day-4-lists-and-tuples)
 - [Day 5: Sets and Dictionaries](#day-5-sets-and-dictionaries)
-  
+- [Day 6: Conditional Statements](#day-6-conditional-statements)
 
 ## ✅ Training Checkpoints
 
@@ -22,6 +22,7 @@ Jump to a training day:
 - [x] Day 3 — Strings
 - [x] Day 4 — Lists and tuples
 - [x] Day 5 — Sets and dictionaries
+- [x] Day 6 — Conditional statements
 
 ## 🎮 Daily Python Missions
 
@@ -87,6 +88,19 @@ Open a day to see its topic and mini-mission. Mark a mission complete by changin
 **Learned:** Sets and dictionaries for organizing data.
 
 **Mini-mission:** Put a few values, including a duplicate, in a set. Then make a dictionary with a few key-value pairs.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 6: Conditional Statements
+
+<details>
+<summary>Open Day 6 mission</summary>
+
+**Learned:** Python conditional statements, including `if`, `if-else`, and `if-elif-else`.
+
+**Mini-mission:** Write a program that checks whether a number is positive, negative, or zero, and whether it is even or odd.
 
 - [ ] Try the mission
 
