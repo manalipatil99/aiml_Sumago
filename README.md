@@ -1,0 +1,101 @@
+# 🚀 AIML Internship: Python Power-Up Log
+
+Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the first five days of my training.
+
+> **Mission:** Learn the Python fundamentals that help power bigger AIML projects.
+
+## 🧭 Mission Control
+
+Jump to a training day:
+
+- [Day 1: Python Basics](#day-1-python-basics-and-syntax)
+- [Day 2: Data Types and Operators](#day-2-data-types-and-operators)
+- [Day 3: Strings](#day-3-strings)
+- [Day 4: Lists and Tuples](#day-4-lists-and-tuples)
+- [Day 5: Sets and Dictionaries](#day-5-sets-and-dictionaries)
+  
+
+## ✅ Training Checkpoints
+
+- [x] Day 1 — Python basics and syntax
+- [x] Day 2 — Data types and operators
+- [x] Day 3 — Strings
+- [x] Day 4 — Lists and tuples
+- [x] Day 5 — Sets and dictionaries
+
+## 🎮 Daily Python Missions
+
+Open a day to see its topic and mini-mission. Mark a mission complete by changing `[ ]` to `[x]` after trying it.
+
+### Day 1: Python Basics and Syntax
+
+<details>
+<summary>Open Day 1 mission</summary>
+
+**Learned:** Python's basic syntax and program structure.
+
+**Mini-mission:** Write a tiny Python program that prints a greeting and introduces you.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 2: Data Types and Operators
+
+<details>
+<summary>Open Day 2 mission</summary>
+
+**Learned:** Python data types and operators.
+
+**Mini-mission:** Pick two numbers, use an arithmetic operator, and print the result.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 3: Strings
+
+<details>
+<summary>Open Day 3 mission</summary>
+
+**Learned:** Strings, a sequential data type used to work with text.
+
+**Mini-mission:** Create a string and print its length.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 4: Lists and Tuples
+
+<details>
+<summary>Open Day 4 mission</summary>
+
+**Learned:** Lists and tuples, two sequential data types.
+
+**Mini-mission:** Create a list of three favorite topics and a tuple containing three fixed values.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 5: Sets and Dictionaries
+
+<details>
+<summary>Open Day 5 mission</summary>
+
+**Learned:** Sets and dictionaries for organizing data.
+
+**Mini-mission:** Put a few values, including a duplicate, in a set. Then make a dictionary with a few key-value pairs.
+
+- [ ] Try the mission
+
+</details>
+
+## 🗂️ Project Files
+
+The Python files in this repository contain practice exercises from my training.
+
+## 🔜 Next Level
+
+I’ll keep adding new topics and exercises as my internship continues. More Python power-ups ahead!
