@@ -228,3 +228,120 @@ if result == 0:
     print(n, "is even")
 else:
     print(n, "is odd")
+
+
+# Task 1 - Operators
+a = int(input("Enter the first integer: "))
+b = int(input("Enter the second integer: "))
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Floor division:", a // b)
+print("Remainder:", a % b)
+print("Exponentiation:", a ** b)
+
+
+# Task 2 - Area and perimeter of a rectangle
+length = float(input("Enter the length: "))
+width = float(input("Enter the width: "))
+
+area = length * width
+perimeter = 2 * (length + width)
+
+print("Area:", area)
+print("Perimeter:", perimeter)
+
+
+# Task 3 - Check divisibility by 3 and 5
+number = int(input("Enter an integer: "))
+result = number % 3 == 0 and number % 5 == 0
+print(result)
+
+
+# Task 4 - Update balance
+balance = 1000
+balance += 500
+balance -= 200
+print("Final balance:", balance)
+
+
+# Task 5 - Bitwise operators
+a = 12
+b = 5
+
+print("AND:", a & b)
+print("OR:", a | b)
+print("XOR:", a ^ b)
+print("Left shift of a by 1:", a << 1)
+print("Right shift of a by 6:", a >> 6)
+
+
+# Task 6 - Comparison operators
+a = int(input("Enter the first integer: "))
+b = int(input("Enter the second integer: "))
+
+print("Equal:", a == b)
+print("Not equal:", a != b)
+print("Greater than:", a > b)
+print("Less than:", a < b)
+print("Greater than or equal to:", a >= b)
+print("Less than or equal to:", a <= b)
+
+
+# Task 7 - Add names to a list
+students = ["Asha", "Ravi", "Neha", "Amit", "Sara"]
+students.append("Kiran")
+students.insert(2, "Meena")
+print("Updated student list:", students)
+
+
+# Task 8 - Remove items from a list
+a = [10, 20, 30, 40, 50]
+a.remove(30)
+popped_value = a.pop()
+
+print("Updated list:", a)
+print("Popped value:", popped_value)
+
+
+# Task 9 - Sort, count and reverse a list
+a = [40, 10, 30, 20, 10]
+a.sort()
+print("Sorted list:", a)
+print("Number of times 10 appears:", a.count(10))
+a.reverse()
+print("Reversed list:", a)
+
+
+# Task 10 - Marks total, average, highest and lowest
+mark1 = int(input("Enter mark 1: "))
+mark2 = int(input("Enter mark 2: "))
+mark3 = int(input("Enter mark 3: "))
+mark4 = int(input("Enter mark 4: "))
+mark5 = int(input("Enter mark 5: "))
+
+marks = [mark1, mark2, mark3, mark4, mark5]
+print("Total:", sum(marks))
+print("Average:", sum(marks) / len(marks))
+print("Highest mark:", max(marks))
+print("Lowest mark:", min(marks))
+
+
+# Task 11 - Extend a list and check for a value
+a = [10, 20, 30]
+b = [40, 50]
+a.extend(b)
+
+print("Combined list:", a)
+print("Is 40 in the list:", 40 in a)
+
+
+# Task 12 - Find an index and clear the list
+a = [10, 20, 30, 40]
+index = a.index(30)
+print("Index of 30:", index)
+
+a.clear()
+print("List after clearing:", a)
