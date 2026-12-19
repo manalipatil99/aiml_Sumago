@@ -1,6 +1,6 @@
 # 🚀 AIML Internship: Python Power-Up Log
 
-Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the first six days of my training.
+Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the training topics covered so far.
 
 > **Mission:** Learn the Python fundamentals that help power bigger AIML projects.
 
@@ -14,6 +14,7 @@ Jump to a training day:
 - [Day 4: Lists and Tuples](#day-4-lists-and-tuples)
 - [Day 5: Sets and Dictionaries](#day-5-sets-and-dictionaries)
 - [Day 6: Conditional Statements](#day-6-conditional-statements)
+- [Day 7: Control Statements](#day-7-control-statements)
 
 ## ✅ Training Checkpoints
 
@@ -23,6 +24,7 @@ Jump to a training day:
 - [x] Day 4 — Lists and tuples
 - [x] Day 5 — Sets and dictionaries
 - [x] Day 6 — Conditional statements
+- [x] Day 7 — Control statements
 
 ## 🎮 Daily Python Missions
 
@@ -106,9 +108,35 @@ Open a day to see its topic and mini-mission. Mark a mission complete by changin
 
 </details>
 
+### Day 7: Control Statements
+
+<details>
+<summary>Open Day 7 mission</summary>
+
+**Learned:** Menu-driven programs and control statements such as `break`, `continue`, and `pass`.
+
+**Mini-mission:** Create a menu-driven program that performs list and dictionary operations and uses loop-control statements.
+
+- [ ] Try the mission
+
+</details>
+
 ## 🗂️ Project Files
 
-The Python files in this repository contain practice exercises from my training.
+The Python files in this repository contain practice exercises from the training:
+
+| File | Topic |
+| --- | --- |
+| `Operators.py` | Arithmetic, comparison, logical, and bitwise operators |
+| `String.py` | String operations |
+| `dict.py` | Dictionary operations |
+| `emp_record.py` | Employee record practice |
+| `if-else.py` | Conditional statements |
+| `list.py` | List operations |
+| `sets.py` | Set operations |
+| `Statements.py` | Menu-driven programs and control statements |
+| `student_reportcard.py` | Student report-card practice |
+| `tuples.py` | Tuple operations |
 
 ## 🔜 Next Level
 
