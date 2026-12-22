@@ -15,6 +15,7 @@ Jump to a training day:
 - [Day 5: Sets and Dictionaries](#day-5-sets-and-dictionaries)
 - [Day 6: Conditional Statements](#day-6-conditional-statements)
 - [Day 7: Control Statements](#day-7-control-statements)
+- [Day 8: Functions](#day-8-functions)
 
 ## ✅ Training Checkpoints
 
@@ -25,6 +26,7 @@ Jump to a training day:
 - [x] Day 5 — Sets and dictionaries
 - [x] Day 6 — Conditional statements
 - [x] Day 7 — Control statements
+- [x] Day 8 — Functions
 
 ## 🎮 Daily Python Missions
 
@@ -121,6 +123,19 @@ Open a day to see its topic and mini-mission. Mark a mission complete by changin
 
 </details>
 
+### Day 8: Functions
+
+<details>
+<summary>Open Day 8 mission</summary>
+
+**Learned:** Python functions, including function definitions, parameters, arguments, return values, and lambda functions.
+
+**Mini-mission:** Create functions that perform calculations, process data, and demonstrate the use of parameters and return values.
+
+- [ ] Try the mission
+
+</details>
+
 ## 🗂️ Project Files
 
 The Python files in this repository contain practice exercises from the training:
@@ -131,6 +146,7 @@ The Python files in this repository contain practice exercises from the training
 | `String.py` | String operations |
 | `dict.py` | Dictionary operations |
 | `emp_record.py` | Employee record practice |
+| `functions.py` | Function definitions, parameters, return values, and lambda functions |
 | `if-else.py` | Conditional statements |
 | `list.py` | List operations |
 | `sets.py` | Set operations |
