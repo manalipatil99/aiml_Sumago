@@ -16,6 +16,8 @@ Jump to a training day:
 - [Day 6: Conditional Statements](#day-6-conditional-statements)
 - [Day 7: Control Statements](#day-7-control-statements)
 - [Day 8: Functions](#day-8-functions)
+- [Day 9: NumPy Practice](#day-9-numpy-practice)
+- [Day 10: Pandas Practice](#day-10-pandas-practice)
 
 ## ✅ Training Checkpoints
 
@@ -27,6 +29,8 @@ Jump to a training day:
 - [x] Day 6 — Conditional statements
 - [x] Day 7 — Control statements
 - [x] Day 8 — Functions
+- [x] Day 9 — NumPy practice
+- [x] Day 10 — Pandas practice
 
 ## 🎮 Daily Python Missions
 
@@ -136,6 +140,32 @@ Open a day to see its topic and mini-mission. Mark a mission complete by changin
 
 </details>
 
+### Day 9: NumPy Practice
+
+<details>
+<summary>Open Day 9 mission</summary>
+
+**Learned:** NumPy arrays, including array creation, dimensions, and shapes.
+
+**Mini-mission:** Create one-dimensional and multi-dimensional NumPy arrays, then print their dimensions and shapes.
+
+- [ ] Try the mission
+
+</details>
+
+### Day 10: Pandas Practice
+
+<details>
+<summary>Open Day 10 mission</summary>
+
+**Learned:** Pandas Series and DataFrames, including data creation, indexing, and loading data from CSV files.
+
+**Mini-mission:** Create a Pandas Series and DataFrame, then load `cars.csv` and explore its contents.
+
+- [ ] Try the mission
+
+</details>
+
 ## 🗂️ Project Files
 
 The Python files in this repository contain practice exercises from the training:
@@ -153,6 +183,9 @@ The Python files in this repository contain practice exercises from the training
 | `Statements.py` | Menu-driven programs and control statements |
 | `student_reportcard.py` | Student report-card practice |
 | `tuples.py` | Tuple operations |
+| `numpyprc.py` | NumPy array and shape practice |
+| `pandaspractice/main.py` | Pandas Series, DataFrame, and CSV practice |
+| `pandaspractice/cars.csv` | Dataset used for Pandas practice |
 
 ## 🔜 Next Level
 
